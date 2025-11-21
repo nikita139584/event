@@ -1,0 +1,14 @@
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\bin\Debug\net10.0\ConsoleApp29.exe
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\bin\Debug\net10.0\ConsoleApp29.deps.json
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\bin\Debug\net10.0\ConsoleApp29.runtimeconfig.json
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\bin\Debug\net10.0\ConsoleApp29.dll
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\bin\Debug\net10.0\ConsoleApp29.pdb
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\obj\Debug\net10.0\ConsoleApp29.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\obj\Debug\net10.0\ConsoleApp29.AssemblyInfoInputs.cache
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\obj\Debug\net10.0\ConsoleApp29.AssemblyInfo.cs
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\obj\Debug\net10.0\ConsoleApp29.csproj.CoreCompileInputs.cache
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\obj\Debug\net10.0\ConsoleApp29.dll
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\obj\Debug\net10.0\refint\ConsoleApp29.dll
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\obj\Debug\net10.0\ConsoleApp29.pdb
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\obj\Debug\net10.0\ConsoleApp29.genruntimeconfig.cache
+C:\Users\stask\source\repos\ConsoleApp29\ConsoleApp29\obj\Debug\net10.0\ref\ConsoleApp29.dll
